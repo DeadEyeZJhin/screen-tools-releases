@@ -1,6 +1,6 @@
 {
- "versionCode": 18,
- "versionName": "0.6",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v0.6/ScreenshotCrop.apk",
- "notes": "• Fingers + mouse together: thumb on the joystick while the mouse aims, both work at once (Settings → Screen, on by default)\n• Smoother camera: the aim finger now really moves at your Aim rate (it was moving at about half). Aim rate now starts at 250 Hz\n• Fixed: on some Xiaomi tablets the game dropped about 1 in 8 frames after a Stop and Start (144 Hz felt like 100). The app now resets the tablet's touch logger that caused it\n• Stop now stops everything: opening a game no longer starts the mapper again until you tap Play\n• After Stop, a check makes sure nothing is left: the helper, the device hider, the mouse and keyboard, the keyboard switch and the touch path all go back to normal\n• Tip for the smoothest camera: Look ⚙ → Never lift aim finger on, Aim rate 250 Hz"
+ "versionCode": 20,
+ "versionName": "0.6b",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v0.6b/ScreenshotCrop.apk",
+ "notes": "• Recoil on / off and Auto-tune on / off hotkeys now also work while the mouse cursor shows (holding the free cursor key, or out of game mode). Not while the editor is open\n• Fixed: Wireless activation could pair fine and then ask for the code again (it showed \"need-code\"). It now tries the connection again and says what went wrong if it still fails\n• Tip for the smoothest camera: Look ⚙ → Never lift aim finger on, Aim rate 250 Hz. A 500 or 1000 Hz gaming mouse gives even more camera steps than a basic 125 Hz mouse"
 }
