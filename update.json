@@ -1,6 +1,6 @@
 {
- "versionCode": 20,
- "versionName": "0.6b",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v0.6b/ScreenshotCrop.apk",
- "notes": "• Recoil on / off and Auto-tune on / off hotkeys now also work while the mouse cursor shows (holding the free cursor key, or out of game mode). Not while the editor is open\n• Fixed: Wireless activation could pair fine and then ask for the code again (it showed \"need-code\"). It now tries the connection again and says what went wrong if it still fails\n• Tip for the smoothest camera: Look ⚙ → Never lift aim finger on, Aim rate 250 Hz. A 500 or 1000 Hz gaming mouse gives even more camera steps than a basic 125 Hz mouse"
+ "versionCode": 22,
+ "versionName": "0.7",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v0.7/ScreenshotCrop.apk",
+ "notes": "• Your fingers and your mouse now work together properly. The mapper holds the touchscreen and sends your real fingers, mouse and keys to the game as one stream of touches, so touching the screen no longer freezes the camera\n• Fixed: on some phones the touchscreen stopped working after pressing Start. If anything ever goes wrong now, the screen is handed straight back to you\n• Phones without root: mouse and keys still work; your fingers go to the game on their own\n• Virtual Room: Detection test. Tap it, play, and see what a game could notice: touches from mouse and keys, touches from your fingers, where each touch came from, and Android's device list\n• Virtual Room: your touch's numbers (fingers, position, speed, pressure, size) show at the top\n• Start now writes a short check list to the log (Main → Copy log): root, touchscreen, screen size. Send it with a problem report so we see where it stopped\n• Tip for the smoothest camera: Look ⚙ → Never lift aim finger on, Aim rate 250 Hz. A 500 or 1000 Hz gaming mouse gives even more camera steps than a basic 125 Hz mouse"
 }
