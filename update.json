@@ -1,6 +1,6 @@
 {
- "versionCode": 26,
- "versionName": "1.0a",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.0a/ScreenshotCrop.apk",
- "notes": "• Protection: new Hide without folder covers. With Hide Android Device List on, your mouse and keyboard are removed from Android's lists without covering any folders, so the mount list looks like a normal phone's. Plug the mouse and keyboard in before Start\n• Flipping Hide Android Device List or Hide without folder covers now restarts the mapper by itself, so the change applies at once\n• Look card: new Randomize switch. Off = the aim finger always lands on the exact Look spot (Humanize touches on still randomizes it)\n• Fixed: covered device folders could stay after Stop when the mapper had been started several times"
+ "versionCode": 27,
+ "versionName": "1.1",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.1/ScreenshotCrop.apk",
+ "notes": "• Faster keys and fire: the fire tap goes out at once (about 2 ms after the click), keys no longer clash after many taps, and less work runs while you play\n• The mapper rests when nothing is pressed or moving, and wakes at once on any input\n• Randomize the spots: now on free look, zoom, drop, multi, order and swipe buttons too\n• Joystick: A + D (or W + S) held together has a new Mixed choice: Stop or Last pressed wins, picked at random each time\n• Humanize touches now also randomizes macros, and macro / swipe fingers lift where they landed"
 }
