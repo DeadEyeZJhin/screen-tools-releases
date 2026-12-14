@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.9",
-  "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v0.9/ScreenshotCrop.apk",
-  "notes": "• Floating menu: the Pause button is now a Stop button that turns the mapper fully off\n• Hotkeys can be a combo: hold Ctrl, Shift or Alt and press a key (for example Ctrl + R to open Recoil)\n• Gun and slot keys work while the mouse cursor is showing\n• Settings → Hotkeys: Show all hotkeys lists every key in one place. Keys used twice show in red, and you can change them right there\n• Settings → Mouse: new Steady aim switch sends aim moves on a fixed beat (try it on with 125 Hz). Right click = Back and Type in chat are removed\n• Recoil: the gun list shows each gun's keys above its name (G1|Num1). Hold a gun and drag it to change the order\n• Recoil: Quick adjust key removed\n• Import on a game makes a copy: a layout with the same name as another game's gets a number (Call of Duty 2), so the other game keeps its layout\n• Fixed: a game you added vanished from Layouts after an Import"
+ "versionCode": 25,
+ "versionName": "1.0",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.0/ScreenshotCrop.apk",
+ "notes": "• Smoother aim: the camera moves on an even beat (Steady aim is now on by default)\n• No more camera jump after a stop or at the screen edge: the mouse movement made while the aim finger presses again is added a little at a time\n• Look card: new Re-press wait (how long the next aim finger waits after a lift, 30 ms)\n• Look card: new Hand-over finger switch: near the edge a second finger takes over so long turns never pause. Hand-over time sets how long both fingers stay down (start at 30 ms, raise it if the camera stops at the edge)\n• Fixed: with Hide Android Device List off, old covered device folders stayed until a restart"
 }
