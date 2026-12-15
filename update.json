@@ -1,6 +1,6 @@
 {
- "versionCode": 29,
- "versionName": "1.2a",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.2a/ScreenshotCrop.apk",
- "notes": "• A mouse or keyboard plugged in after Start is now hidden at once too\n• Without root, Block Android M&K Gestures now also stops the keyboard's media and volume keys\n• Virtual Room: new Stress check. It hammers keys, aim and fire for 10 seconds, then shows a result card: delay, aim pauses, slow frames and anything that leaked\n• Stress check \"Any mapper\": presses the same keys for every mapper, so you can compare apps\n• Detection test: the results now sit in two columns and fit the screen\n"
+ "versionCode": 30,
+ "versionName": "1.3",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3/ScreenshotCrop.apk",
+ "notes": "• Stress check now works when you start the mapper with the Virtual Room already open (the phone's three-finger screenshot gesture was stealing the touches)\n• Stress check opens a box: Stress layout, Selected layout or Any mapper, then counts down 1, 2, 3 (tap to cancel)\n• New installs get two ready layouts to test with: \"Tablet size stress test\" and \"Phone size stress test\"\n• Macro taps now follow the button's Randomize spread, so they no longer hit the exact same spot every time\n• The result card fits phone screens and no longer changes after the check ends\n• No more stray taps on the Room's top buttons right after a Stress check\n"
 }
