@@ -1,6 +1,6 @@
 {
- "versionCode": 31,
- "versionName": "1.3a",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3a/ScreenshotCrop.apk",
- "notes": "• Stress check runs smoother: during the check, marks vanish 1 second after you let go (no fade), held fingers show only their last second, and the Look finger keeps its whole path\n• During the check only the top line of the results is drawn, so the Room spends less time drawing\n• The Stress check choices are framed buttons now, and the box is smaller (no big icon)\n• \"Cursor above screen\" is removed from Settings\n"
+ "versionCode": 32,
+ "versionName": "1.3b",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3b/ScreenshotCrop.apk",
+ "notes": "• Stress check: touch dots stay one size (no grow and shrink), so the Room draws less while it runs\n• Messages like the gun name now show and go at once, with no fade\n"
 }
