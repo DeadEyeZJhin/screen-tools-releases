@@ -1,6 +1,6 @@
 {
- "versionCode": 28,
- "versionName": "1.2",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.2/ScreenshotCrop.apk",
+ "versionCode": 29,
+ "versionName": "1.2a",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.2a/ScreenshotCrop.apk",
  "notes": "• A mouse or keyboard plugged in after Start is now hidden at once too\n• Without root, Block Android M&K Gestures now also stops the keyboard's media and volume keys\n• Virtual Room: new Stress check. It hammers keys, aim and fire for 10 seconds, then shows a result card: delay, aim pauses, slow frames and anything that leaked\n• Stress check \"Any mapper\": presses the same keys for every mapper, so you can compare apps\n• Detection test: the results now sit in two columns and fit the screen\n"
 }
