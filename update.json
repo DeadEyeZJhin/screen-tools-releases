@@ -1,6 +1,6 @@
 {
- "versionCode": 27,
- "versionName": "1.1",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.1/ScreenshotCrop.apk",
- "notes": "• Faster keys and fire: the fire tap goes out at once (about 2 ms after the click), keys no longer clash after many taps, and less work runs while you play\n• The mapper rests when nothing is pressed or moving, and wakes at once on any input\n• Randomize the spots: now on free look, zoom, drop, multi, order and swipe buttons too\n• Joystick: A + D (or W + S) held together has a new Mixed choice: Stop or Last pressed wins, picked at random each time\n• Humanize touches now also randomizes macros, and macro / swipe fingers lift where they landed"
+ "versionCode": 28,
+ "versionName": "1.2",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.2/ScreenshotCrop.apk",
+ "notes": "• A mouse or keyboard plugged in after Start is now hidden at once too\n• Without root, Block Android M&K Gestures now also stops the keyboard's media and volume keys\n• Virtual Room: new Stress check. It hammers keys, aim and fire for 10 seconds, then shows a result card: delay, aim pauses, slow frames and anything that leaked\n• Stress check \"Any mapper\": presses the same keys for every mapper, so you can compare apps\n• Detection test: the results now sit in two columns and fit the screen\n"
 }
