@@ -1,6 +1,6 @@
 {
- "versionCode": 33,
- "versionName": "1.3c",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3c/ScreenshotCrop.apk",
- "notes": "• New Randomize switch at the top of Protection: Off turns off every random change in every layout at once (buttons, stick, Look spot, macros). Your buttons keep their own settings, so On brings them back\n"
+ "versionCode": 34,
+ "versionName": "1.3d",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3d/ScreenshotCrop.apk",
+ "notes": "• Fixed: sometimes no tap reached the game (your fingers and the mapper both), often after a match ended. Two of the app's see-through windows were stacked, and Android throws away touches under windows that add up to more than 80 % opacity\n• Now every see-through window the app shows (cursor, keys, crosshair, status pill, messages) is counted, and windows that overlap get a little lighter so the total always stays under that limit\n"
 }
