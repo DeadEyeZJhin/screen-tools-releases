@@ -1,6 +1,6 @@
 {
- "versionCode": 32,
- "versionName": "1.3b",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3b/ScreenshotCrop.apk",
- "notes": "• Stress check: touch dots stay one size (no grow and shrink), so the Room draws less while it runs\n• Messages like the gun name now show and go at once, with no fade\n"
+ "versionCode": 33,
+ "versionName": "1.3c",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3c/ScreenshotCrop.apk",
+ "notes": "• New Randomize switch at the top of Protection: Off turns off every random change in every layout at once (buttons, stick, Look spot, macros). Your buttons keep their own settings, so On brings them back\n"
 }
