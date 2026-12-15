@@ -1,6 +1,6 @@
 {
- "versionCode": 34,
- "versionName": "1.3d",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3d/ScreenshotCrop.apk",
- "notes": "• Fixed: sometimes no tap reached the game (your fingers and the mapper both), often after a match ended. Two of the app's see-through windows were stacked, and Android throws away touches under windows that add up to more than 80 % opacity\n• Now every see-through window the app shows (cursor, keys, crosshair, status pill, messages) is counted, and windows that overlap get a little lighter so the total always stays under that limit\n"
+ "versionCode": 35,
+ "versionName": "1.3e",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.3e/ScreenshotCrop.apk",
+ "notes": "• Protection → Randomize (preset): on = one safe preset for every layout. Off = each layout decides: Randomize on/off on its card (Layouts) or in the floating ball's This layout\n• New: Strict preset (shows while the preset is on): wider numbers for games with strict detection (taps ± 30 px, aim finger ± 100 px)\n• New in the Look card: Landing spread (how far the aim finger lands off the Look spot, default ± 30 px) and Edge gap (the aim finger lifts this far before the screen side, default 50 px)\n• Every touch now stays at least 3 px inside the screen, Continuous camera too\n• Light / Medium / Human levels and Humanize touches are gone: the preset or your layout's own settings replace them\n• Fixed: the Stress check's own layout was missing after an update. It now comes back by itself\n• Detection test: shows any setting that changes while it runs, and how close the mapper's touches get to the screen side\n"
 }
