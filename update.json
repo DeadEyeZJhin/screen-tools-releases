@@ -1,6 +1,6 @@
 {
- "versionCode": 36,
- "versionName": "1.4",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.4/ScreenshotCrop.apk",
- "notes": "• The joystick moves like a real thumb when randomized: it glides out in quick steps, lands a little off each direction and ends a bit past it, and shifts slightly while held. Every game gets its own starting numbers, picked by its app\n• Protection → Global Randomization: one switch. On = the strict preset for every layout with Randomize on. Off = each layout's own settings. Each layout's Randomize (its card, or This layout in the floating ball) turns it on or off for that game\n• Games with strict checks are marked Strict on their card, and their Randomize stays on while Global Randomization is on\n• New in the joystick settings: Randomization settings. Start from a preset, then fine-tune 11 settings and the glide style. Each has an ⓘ, a live guide on the stick, and a green mark at the preset's value. On a strict game, changing them asks first and explains the risk\n• Smooth stick is greyed out while the stick is randomized (it would undo the randomization)\n"
+ "versionCode": 37,
+ "versionName": "1.5",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.5/ScreenshotCrop.apk",
+ "notes": "• Smoother games: the Start button's ring stops when you leave the menu, so the app no longer wakes up on every screen refresh while you play\n• Xiaomi phones: hiding the mouse and keyboard could leave the phone's touch checker eating a whole CPU core. It is now restarted right after, so it can't\n• Logs are small files now: one per run (log-date-time.txt), 10 KB each, only the newest 5 kept\n"
 }
