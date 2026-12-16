@@ -1,6 +1,6 @@
 {
- "versionCode": 37,
- "versionName": "1.5",
- "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.5/ScreenshotCrop.apk",
- "notes": "• Smoother games: the Start button's ring stops when you leave the menu, so the app no longer wakes up on every screen refresh while you play\n• Xiaomi phones: hiding the mouse and keyboard could leave the phone's touch checker eating a whole CPU core. It is now restarted right after, so it can't\n• Logs are small files now: one per run (log-date-time.txt), 10 KB each, only the newest 5 kept\n"
+ "versionCode": 38,
+ "versionName": "1.6",
+ "url": "https://github.com/DeadEyeZJhin/screen-tools-releases/releases/download/v1.6/ScreenshotCrop.apk",
+ "notes": "• Smoother Editor key: the editor is kept and only shown or hidden, so spamming it costs the game far less\n• Spamming the Editor key while moving the mouse no longer drags the Look key in the editor\n• Spamming the Recoil or Settings key no longer crashes the app, and no longer saves a full backup on every press\n• Mouse and keyboard no longer go missing after the app restarts or updates\n• Stop no longer shows \"has stopped\"\n• Stress check: no more presses arriving after the result while you record the screen\n"
 }
